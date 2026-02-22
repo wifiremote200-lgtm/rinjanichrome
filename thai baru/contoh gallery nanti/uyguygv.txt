@@ -1,0 +1,76 @@
+Silakan buat dua file baru di folder paling luar (Folder Utama), sejajar dengan file index.html Anda.
+
+1. File robots.txt
+File ini adalah "satpam" yang memberi tahu mesin pencari (Googlebot) pintu mana yang boleh dimasuki.
+
+Buat file baru bernama robots.txt dan isi dengan kode berikut:
+
+Plaintext
+User-agent: *
+Allow: /
+
+Sitemap: https://rinjanitrekkingasia.com/sitemap.xml
+Penjelasan:
+
+User-agent: *: Aturan ini berlaku untuk semua robot (Google, Bing, Yahoo, dll).
+
+Allow: /: Mengizinkan robot untuk membaca seluruh isi website.
+
+Sitemap: Memberi tahu robot di mana peta situs (sitemap) berada.
+
+2. File sitemap.xml
+File ini adalah "peta" yang berisi daftar semua halaman penting di website Anda. Google lebih suka membaca file ini daripada mencari manual satu per satu.
+
+Buat file baru bernama sitemap.xml dan isi dengan kode berikut: (Catatan: Saya menggunakan domain rinjanitrekkingasia.com sesuai kode Anda sebelumnya. Jika domain asli Anda berbeda, silakan ganti bagian tersebut).
+
+XML
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+   <url>
+      <loc>https://rinjanitrekkingasia.com/</loc>
+      <lastmod>2026-02-07</lastmod>
+      <priority>1.00</priority>
+   </url>
+   <url>
+      <loc>https://rinjanitrekkingasia.com/index.html</loc>
+      <lastmod>2026-02-07</lastmod>
+      <priority>0.80</priority>
+   </url>
+
+   <url>
+      <loc>https://rinjanitrekkingasia.com/package/package-crater-rim.html</loc>
+      <lastmod>2026-02-07</lastmod>
+      <priority>0.80</priority>
+   </url>
+   <url>
+      <loc>https://rinjanitrekkingasia.com/package/package-4d3n-summit.html</loc>
+      <lastmod>2026-02-07</lastmod>
+      <priority>0.80</priority>
+   </url>
+
+   <url>
+      <loc>https://rinjanitrekkingasia.com/blog/guide-trekking-rinjani.html</loc>
+      <lastmod>2026-02-07</lastmod>
+      <priority>0.70</priority>
+   </url>
+
+</urlset>
+3. Cara Menggunakannya (Langkah Final)
+Setelah Anda mengupload website Anda ke hosting (internet), Anda harus mendaftarkan kedua file ini ke Google Search Console. Ini adalah "Kantor Resmi" untuk mendaftarkan website ke Google.
+
+Langkahnya:
+
+Buka Google Search Console.
+
+Login dengan Gmail bisnis Anda.
+
+Masukkan nama domain Anda (misal: rinjanitrekkingasia.com).
+
+Setelah terverifikasi, cari menu "Sitemaps" di sebelah kiri.
+
+Masukkan teks sitemap.xml lalu klik Submit.
+
+Hasilnya: Dalam waktu beberapa hari, Google akan mengirim "robot"-nya untuk membaca file tersebut, dan halaman-halaman website Anda akan mulai muncul di hasil pencarian Google ketika orang mengetik kata kunci yang relevan.
+
+Apakah Anda sudah punya hosting/domain sendiri atau masih menjalankannya di komputer lokal?

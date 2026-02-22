@@ -1,0 +1,85 @@
+A. Sisi Teknis (Agar Website Cepat & Disukai Google)
+1. Optimasi Gambar (Wajib!)
+Website travel biasanya berat karena banyak foto bagus. Jika foto berat, web jadi lambat, dan pengunjung akan kabur.
+
+Gunakan Format WebP: Jangan pakai JPG/PNG mentah. Ubah ke format WebP (lebih ringan 30-50% tanpa mengurangi kualitas).
+
+Kompres Gambar: Sebelum upload, kompres dulu menggunakan tools seperti TinyPNG atau Illoveimg.
+
+Lazy Loading: Tambahkan loading="lazy" pada tag gambar agar gambar hanya dimuat saat di-scroll.
+
+HTML
+<img src="img/gunung.webp" alt="Pemandangan Rinjani" loading="lazy">
+2. Buat File sitemap.xml dan robots.txt
+Google butuh peta untuk menjelajahi website Anda.
+
+sitemap.xml: Daftar semua halaman yang ada di web Anda.
+
+robots.txt: Instruksi untuk Google (halaman mana yang boleh diambil). (Jika Anda mau, saya bisa buatkan contoh koding untuk kedua file ini).
+
+3. Gunakan HTTPS (Gembok Hijau)
+Pastikan hosting Anda memiliki SSL Certificate. Website tanpa HTTPS akan dilabeli "Not Secure" oleh Google dan membuat turis takut bertransaksi.
+
+4. Meta Tags yang Unik
+Setiap halaman (index.html, package-4d3n.html, dll) harus punya Title dan Description yang berbeda.
+
+Salah: Judul semua halaman "Rinjani Trekking Asia".
+
+Benar:
+
+Home: "Rinjani Trekking Asia | Best Organizer in Senaru"
+
+Paket: "4D3N Summit & Lake Package | Rinjani Trekking Asia"
+
+B. Sisi Desain & Profesionalitas (Agar Turis Percaya)
+1. Tambahkan "Social Proof" (Testimoni)
+Turis bule sangat bergantung pada review. Karena website baru belum ada review TripAdvisor, Anda bisa pasang bagian "What Our Guests Say".
+
+Minta klien lama kirim foto mereka saat trekking + komentar pendek.
+
+Pasang di Halaman Utama (Home).
+
+2. Tampilkan Wajah Tim (About Us)
+Website penipuan biasanya tidak menampilkan orang asli.
+
+Buat halaman About Us.
+
+Pasang foto Anda, foto guide, dan foto porters.
+
+Ceritakan pengalaman tim Anda (misal: "Our guides have 10+ years experience").
+
+3. Lisensi & Keamanan
+Di bagian Footer (bawah), cantumkan jika Anda punya lisensi resmi bisnis tur. Ini meningkatkan kepercayaan 100%.
+
+C. Sisi SEO (Agar Ranking 1)
+1. Google Business Profile (Sangat Penting!)
+SEO Lokal adalah kunci bisnis trekking.
+
+Daftarkan bisnis Anda di Google Maps (Google Business Profile).
+
+Isi lengkap: Alamat, No WA, Website.
+
+Minta setiap tamu yang selesai trekking untuk memberi Bintang 5 di Google Maps. Semakin banyak review, semakin tinggi ranking website Anda di pencarian lokal.
+
+2. Strategi Keyword "Long Tail"
+Jangan hanya tembak kata kunci "Rinjani Trekking" (saingannya berat). Gunakan kata kunci spesifik di artikel blog, contohnya:
+
+"Is Rinjani hard for beginners?"
+
+"Rinjani trekking packing list"
+
+"Rinjani trekking price 2026"
+
+"Best toilet tent service Rinjani" (Bule sangat peduli soal kebersihan toilet).
+
+3. Backlink (Tautan Balik)
+Google menganggap website Anda "penting" jika website lain mencantumkan link ke web Anda.
+
+Buat akun di TripAdvisor, Lonely Planet Forum, atau Reddit Travel.
+
+Jawab pertanyaan orang disana, dan sesekali cantumkan link ke artikel blog Anda yang relevan (jangan nyepam jualan, tapi bantu jawab).
+
+Langkah Selanjutnya untuk Coding Anda?
+Agar website Anda benar-benar lengkap secara teknis SEO, saya sarankan kita membuat file sitemap.xml dan robots.txt sekarang.
+
+Apakah Anda ingin saya buatkan koding untuk kedua file tersebut? (Ini file yang sangat kecil tapi wajib ada).
